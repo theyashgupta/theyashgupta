@@ -35,12 +35,12 @@ Also here: [ITR Computation](https://github.com/theyashgupta/income-computation)
 
 ## Before this
 
-| | |
-|---|---|
-| **Zoniqx** | Architected the backend of its tokenization platform, and worked on the contracts behind [ERC-7518](https://eips.ethereum.org/EIPS/eip-7518) |
-| **PROPC and WELF** | Created both tokens. Both are live on Ethereum |
-| **NugVerse** | Built [nugverse.app](https://nugverse.app), a marketplace where brands source creators |
-| **Unify** | Facial recognition for India's National Crime Records Bureau, over a database of 100,000 images |
+<table>
+<tr><td><b>Zoniqx</b></td><td>Architected the backend of its tokenization platform, and worked on the contracts behind <a href="https://eips.ethereum.org/EIPS/eip-7518">ERC-7518</a></td></tr>
+<tr><td><b>PROPC and WELF</b></td><td>Created both tokens. Both are live on Ethereum</td></tr>
+<tr><td><b>NugVerse</b></td><td>Built <a href="https://nugverse.app">nugverse.app</a>, a marketplace where brands source creators</td></tr>
+<tr><td><b>Unify</b></td><td>Facial recognition for India's National Crime Records Bureau, over a database of 100,000 images</td></tr>
+</table>
 
 ## What I build with
 
@@ -54,5 +54,4 @@ Also here: [ITR Computation](https://github.com/theyashgupta/income-computation)
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theyashgupta&theme=github_dark" alt="Contribution details" width="100%">
-  <img src="https://streak-stats.demolab.com?user=theyashgupta&theme=github-dark-blue&hide_border=true&ring=e9a25c&fire=e9a25c&currStreakLabel=e9a25c" alt="Contribution streak">
 </p>
